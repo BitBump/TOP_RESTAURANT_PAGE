@@ -1,0 +1,26 @@
+{
+  "name": "top_restaurant_page",
+  "version": "1.0.0",
+  "description": "A project to practice modules and bundling(webpack) usage",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BitBump/TOP_RESTAURANT_PAGE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/BitBump/TOP_RESTAURANT_PAGE/issues"
+  },
+  "homepage": "https://github.com/BitBump/TOP_RESTAURANT_PAGE#readme",
+  "devDependencies": {
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1"
+  }
+}
